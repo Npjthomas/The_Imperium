@@ -23,9 +23,9 @@ permalink: '/inventory/'
 
 | Currency | Quantity |
 |:-----|:--------:|
-| Golden Suns (Solarii)     &emsp; &emsp;| 3,264      |
-| Silver Moons (Lunarii)    &emsp; &emsp;| 4,762      |
-| Gems and Trinkets         &emsp; &emsp;| 1,525gp    |
+| Golden Suns (Solarii)     &emsp; &emsp;| 2,475      | <!-- -850g removed for belt, guidance, and leatherworking kit, +51 for salvage -->
+| Silver Moons (Lunarii)    &emsp; &emsp;| 4,777      | <!-- +15 for salvage -->
+| Gems and Trinkets         &emsp; &emsp;| 1,525gp    | <!-- -200g for pearl of power -->
 | Pearl (Identify)          &emsp; &emsp;| 100gp      |
 
 
@@ -87,12 +87,12 @@ permalink: '/inventory/'
 |Aberration  &emsp; &emsp;|Subeye                    &emsp; &emsp;|Dreamreaver       &emsp; &emsp;| 2 &emsp; &emsp;| &emsp; &emsp; 5  | 
 |Aberration  &emsp; &emsp;|Hide                      &emsp; &emsp;|Dreamreaver       &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 20 | <!-- Robe of Beuareve-->
 |Aberration  &emsp; &emsp;|Bone                      &emsp; &emsp;|Dreamreaver       &emsp; &emsp;| 3 &emsp; &emsp;| &emsp; &emsp; 10 | <!-- Time Splitter -->
-|Aberration  &emsp; &emsp;|Horn                      &emsp; &emsp;|Maenad            &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 10 | <!-- Pearl of Power -->
+|Aberration  &emsp; &emsp;|Horn                      &emsp; &emsp;|Maenad            &emsp; &emsp;| 0 &emsp; &emsp;| &emsp; &emsp; 10 | <!-- Pearl of Power -->
 |Aberration  &emsp; &emsp;|Hide                      &emsp; &emsp;|Goatman           &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 20 |
 |Humanoid    &emsp; &emsp;|Eye                       &emsp; &emsp;|Myrmeke Advanced  &emsp; &emsp;| 2 &emsp; &emsp;| &emsp; &emsp; 5  | <!-- Gogles of Night? -->
 |Humanoid    &emsp; &emsp;|Liver                     &emsp; &emsp;|Myrmeke Advanced  &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 15 | <!-- Ring of Psychic Resitance -->
 |Humanoid    &emsp; &emsp;|Brain                     &emsp; &emsp;|Myrmeke Advanced  &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 20 | <!-- Headband of Intellect -->
-|Drakon      &emsp; &emsp;|Pouch of Scales           &emsp; &emsp;|Python            &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 5  | <!-- Dragon Scale Mail (Black), +3 Shield-->                                       <!-- [V][L] Awaiting Update-->
+|Drakon      &emsp; &emsp;|Pouch of Scales           &emsp; &emsp;|Python            &emsp; &emsp;| 0 &emsp; &emsp;| &emsp; &emsp; 5  | <!-- Dragon Scale Mail (Black), +3 Shield-->                                       <!-- [V][L] Awaiting Update-->
 |Drakon      &emsp; &emsp;|Bone                      &emsp; &emsp;|Python            &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 10 | <!-- +3 Armor -->                                                                  <!-- [L] Awaiting Update-->
 |Drakon      &emsp; &emsp;|Pouch of Teeth            &emsp; &emsp;|Python            &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 10 | <!-- +3 Ammunition -->                                                             
 |Drakon      &emsp; &emsp;|Eye                       &emsp; &emsp;|Python            &emsp; &emsp;| 1 &emsp; &emsp;| &emsp; &emsp; 15 | <!-- Ring of Acid Resistance, Dragon-Touched Focus -->                             
@@ -105,10 +105,6 @@ permalink: '/inventory/'
 |Flax               &emsp; &emsp; |Raw          &emsp; &emsp;| 3s               |
 |Copper Ore         &emsp; &emsp; |Raw          &emsp; &emsp;| 25g              |
 |Black Laurel Wood  &emsp; &emsp; |Raw          &emsp; &emsp;| 126g             |
-|2 Steel Swords     &emsp; &emsp; |Refined      &emsp; &emsp;| 5g (salvaged)    |
-|2 Bronze Swords    &emsp; &emsp; |Refined      &emsp; &emsp;| 3g (salvaged)    |
-|3 Bronze Spears    &emsp; &emsp; |Refined      &emsp; &emsp;| 5s (salvaged)    |
-|5 Bronze Shields   &emsp; &emsp; |Refined      &emsp; &emsp;| 7g (salvaged)    |
 
 
 
@@ -116,7 +112,7 @@ permalink: '/inventory/'
 
 |Type         |Quantity       |
 |:------------|:-------------:|
-|Frail      &emsp; &emsp; | 4       | <!-- 1 added from Giant Snake-->
+|Frail      &emsp; &emsp; | 2       | <!-- two removed for pearl of power and drakon belt-->
 |Robust     &emsp; &emsp; | 1       | <!-- 1 added for Zahur -->
 |Potent     &emsp; &emsp; | 0       |
 |Mythic     &emsp; &emsp; | 0       |
