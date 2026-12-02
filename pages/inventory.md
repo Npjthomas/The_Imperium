@@ -23,7 +23,7 @@ permalink: '/inventory/'
 
 | Currency | Quantity |
 |:-----|:--------:|
-| Golden Suns (Solarii)     &emsp; &emsp;| 2,475      | <!-- -850g removed for belt, guidance, and leatherworking kit, +51 for salvage -->
+| Golden Suns (Solarii)     &emsp; &emsp;| 2,225      | <!-- -850g removed for belt, guidance, and leatherworking kit, +51 for salvage. -250g for brothel in election -->
 | Silver Moons (Lunarii)    &emsp; &emsp;| 4,777      | <!-- +15 for salvage -->
 | Gems and Trinkets         &emsp; &emsp;| 1,525gp    | <!-- -200g for pearl of power -->
 | Pearl (Identify)          &emsp; &emsp;| 100gp      |
